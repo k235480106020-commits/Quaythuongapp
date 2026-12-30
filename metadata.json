@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Wheel – Vòng Quay May Mắn",
+  "description": "Ứng dụng Android Lucky Wheel (Kotlin, Jetpack Compose, Material 3) hoạt động offline với bản xem trước tương tác và bộ mã nguồn Android Studio hoàn chỉnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
