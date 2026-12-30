@@ -111,9 +111,25 @@ Chạy thử máy ảo
 
 Mở ứng dụng lần đầu (8 phần thưởng mẫu)
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/030bb093-ed22-4ae3-8460-99295d754368" />
+
 Quay với danh sách 8 phần thưởng
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/daa269ef-20e4-4c67-9f48-5e15e9b703a1" />
+
 Quay khi danh sách trống
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/eef8d06c-e142-490f-9cfb-15bde486a225" />
+
 Thêm / sửa / xóa phần thưởng
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/6bf75342-13fe-4d85-aef4-bee4242b9055" />
+
 Chế độ không trúng lặp lại & trừ số lượng
-Đóng ứng dụng và mở lại (kiểm tra DataStore)
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d7519ac1-df53-4924-9684-f7718a6d8c7b" />
+
+
 Xem và xóa lịch sử trúng thưởng
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/961a2376-414a-410d-895b-c379dfeeb3f2" />
