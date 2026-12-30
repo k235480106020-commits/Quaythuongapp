@@ -7,6 +7,8 @@
 
 ---
 
+
+
 ## Giai đoạn 1: Xây dựng ý tưởng và prompt
 
 ### Mục tiêu
@@ -21,26 +23,24 @@ Xây dựng ứng dụng Android **Lucky Wheel – Vòng Quay May Mắn** phục
 - Lịch sử trúng thưởng và màn hình cài đặt đầy đủ.
 - Lưu trữ offline bằng DataStore Preferences.
 
-### Minh chứng chụp màn hình
-> *(Chèn ảnh chụp màn hình bản phác thảo ý tưởng và prompt thực tế vào thư mục `images/` và gắn đường dẫn tại đây)*
->
-> `![Ý tưởng và prompt](images/01_y_tuong_prompt.png)`
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fefcde47-4c67-4387-9e1a-bb91a76fde24" />
 
----
+<img width="1907" height="1078" alt="image" src="https://github.com/user-attachments/assets/102cc689-cb9a-4f99-b9fa-a81bab71a806" />
 
+Chat tạo prompt 
 ## Giai đoạn 2: Sinh mã nguồn bằng Google AI Studio
 
 ### Nội dung thực hiện
 - Nhập prompt chi tiết vào Google AI Studio để sinh cấu trúc dự án Android Studio (`LuckyWheel/`).
 - Kiểm tra danh sách file đã sinh: cấu hình Gradle (`settings.gradle.kts`, `build.gradle.kts`, `app/build.gradle.kts`), `AndroidManifest.xml`, tài nguyên `res/`, model, `WheelAlgorithm`, `LuckyWheelRepository`, `SoundEffectPlayer`, `LuckyWheelViewModel`, các màn hình Jetpack Compose và kiểm thử đơn vị `WheelAlgorithmTest.kt`.
 - Rà soát thuật toán tính góc dừng (`computeTargetRotation` và `getIndexAtTopPointer`) để đảm bảo không lệch ô với kim chỉ.
+  
+<img width="1912" height="1078" alt="image" src="https://github.com/user-attachments/assets/ded0d4df-29b7-4fcc-b20f-64a107452932" />
 
-### Minh chứng chụp màn hình
-> *(Chèn ảnh chụp màn hình quá trình sinh mã nguồn và cấu trúc thư mục thực tế)*
->
-> `![Sinh mã nguồn](images/02_sinh_ma_nguon.png)`
 
----
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a39f4a57-5fef-4f13-a231-9bb48c990036" />
+
+Yêu cầu Google AI Studio thực hiện prompt
 
 ## Giai đoạn 3: Quản lý mã nguồn bằng GitHub
 
@@ -57,37 +57,63 @@ Xây dựng ứng dụng Android **Lucky Wheel – Vòng Quay May Mắn** phục
    ```
 3. Kiểm tra lại trên trình duyệt đảm bảo toàn bộ mã nguồn, `README.md` và `nhatky.md` hiển thị đầy đủ.
 
-### Minh chứng chụp màn hình
-> *(Chèn ảnh chụp repository GitHub ở chế độ Public sau khi push thực tế)*
->
-> `![GitHub Public](images/03_github_repository.png)`
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f82e8695-c515-414d-b8aa-d0b55c56295b" />
 
----
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b9c22c00-fa5a-4172-a479-e987d582b728" />
+
+Đăng nhập và tạo repo
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/187f7e38-16ce-44c0-b536-7faac147690f" />
+
+Đẩy dự án lên github
 
 ## Giai đoạn 4: Biên dịch và chạy thử bằng Android Studio
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f69027cd-6de5-4efd-92dd-2f8d701f8ef0" />
+
+Cài đặt Android Studio 
+
 ### Các bước cần thực hiện
 1. Clone repository về máy tính (hoặc giải nén thư mục `LuckyWheel`).
+
 2. Mở bằng Android Studio và thực hiện **Gradle Sync**.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1e603de0-00cc-4116-94ad-f7604de15039" />
+
 3. Chạy unit test `WheelAlgorithmTest` để kiểm chứng thuật toán chọn ô và góc dừng.
+
 4. Thực hiện **Build → Build Bundle(s) / APK(s) → Build APK(s)** để xuất APK debug.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3844268a-eaf5-41b2-ae9e-d4c42c757d6d" />
+
+Build file APK
+
 5. Cài đặt và kiểm thử thực tế 15 kịch bản (danh sách 8 phần thưởng, 1 phần thưởng, danh sách trống, thêm/sửa/xóa, quay nhiều lượt, chế độ không lặp lại, tắt mở lại ứng dụng, lịch sử, âm thanh, màn hình nhiều kích thước).
 
-### Bảng ghi nhận kiểm thử thực tế (cập nhật sau khi chạy trên Android Studio)
-| STT | Kịch bản kiểm thử | Trạng thái | Ghi chú |
-|-----|-------------------|------------|---------|
-| 1 | Mở ứng dụng lần đầu (8 phần thưởng mẫu) | Chưa chạy trên máy thật | Đã chuẩn bị sẵn `DefaultPrizes` |
-| 2 | Quay với danh sách 8 phần thưởng | Chưa chạy trên máy thật | Cần đối chiếu ô dừng dưới kim |
-| 3 | Quay khi chỉ có 1 phần thưởng | Chưa chạy trên máy thật | — |
-| 4 | Quay khi danh sách trống | Chưa chạy trên máy thật | Phải hiện thông báo nhắc thêm |
-| 5 | Thêm / sửa / xóa phần thưởng | Chưa chạy trên máy thật | — |
-| 6 | Chế độ không trúng lặp lại & trừ số lượng | Chưa chạy trên máy thật | — |
-| 7 | Đóng ứng dụng và mở lại (kiểm tra DataStore) | Chưa chạy trên máy thật | — |
-| 8 | Xem và xóa lịch sử trúng thưởng | Chưa chạy trên máy thật | — |
-| 9 | Tắt âm thanh và hiệu ứng pháo giấy | Chưa chạy trên máy thật | — |
 
-### Minh chứng chụp màn hình
-> *(Chèn ảnh chụp Android Studio Gradle Sync thành công, màn hình chạy thử trên máy ảo/điện thoại và màn hình Build APK)*
->
-> `![Android Studio](images/04_android_studio_sync.png)`
-> `![Chạy thử trên thiết bị](images/05_chay_thu_thiet_bi.png)`
+
+Cài đặt máy ảo 
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3d836e26-41e5-45fc-82dc-794332e712dc" />
+
+Tạo máy ảo 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/31779200-2ee8-4fa2-b296-b30d52094700" />
+
+
+Chạy thử máy ảo
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cb1f9252-65fe-4d17-b32e-ed0f862760fa" />
+
+
+
+Mở ứng dụng lần đầu (8 phần thưởng mẫu)
+
+Quay với danh sách 8 phần thưởng
+Quay khi danh sách trống
+Thêm / sửa / xóa phần thưởng
+Chế độ không trúng lặp lại & trừ số lượng
+Đóng ứng dụng và mở lại (kiểm tra DataStore)
+Xem và xóa lịch sử trúng thưởng
